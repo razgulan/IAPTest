@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f334af17bf3a0b448735dff416116c2, type: 3}
+  m_Name: GameData
+  m_EditorClassIdentifier: 
+  gameLevelData: 0
+  gold: 50
+  block: 0
+  isSoundOpen: 0
+  soundValue: 0
+  lastLevelIndex: 0
+  isRetry: 0
+  totalBlockCount: 0
+  giveGold: 0
+  clearBlocksCount: 0
+  shuffleHolesCount: 0
+  shuffleBlocksCount: 0
+  removeads: 0
+  failStack: 0
+  completedBuildings: 
+  buildingsPartsCompleted: 
